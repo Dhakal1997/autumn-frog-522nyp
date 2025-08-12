@@ -1,0 +1,43 @@
+.App {
+  text-align: center;
+}
+.products {
+  margin: 20px;
+  padding: 0;
+  display: grid;
+  gap: 20px;
+  /* flex-direction: column; */
+  grid-template-columns: 1fr 1fr 1fr;
+  /* border: 1px solid black; */
+}
+.products__singles {
+  height: 150px;
+  padding: 20px;
+  /* width: 250px; */
+  background-color: #bdbaba;
+  text-align: center;
+  cursor: pointer;
+  /* border: 1px solid black; */
+}
+.products__singles > img {
+  height: 100%;
+  width: 95;
+  object-fit: cover;
+  margin-bottom: 1px;
+}
+.pagination {
+  margin: 10px;
+  padding: 15px 0;
+  display: flex;
+  justify-content: center;
+}
+.pagination span {
+  border: 1px solid grey;
+  padding: 15px 20px;
+}
+.pagination__selected {
+  background-color: aqua;
+}
+.pagination__disable {
+  opacity: 0;
+}
